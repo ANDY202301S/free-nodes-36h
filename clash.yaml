@@ -8,204 +8,251 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-  - name: "🇯🇵 日本 01"
-    type: "vless"
-    server: "23.27.11.86"
-    port: 443
-    udp: true
-    uuid: "e8a346c2-e14c-4f82-876f-367dc19ee541"
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision-udp443"
-    servername: "jp.burmy.xyz"
-    client-fingerprint: "chrome"
-  - name: "🇰🇷 韩国 01"
-    type: "trojan"
-    server: "158.247.253.243"
-    port: 443
-    udp: true
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    network: "tcp"
-    sni: "connectgraduateswithjobopeningsandgrowprofessionally.com"
-    skip-cert-verify: true
   - name: "🇸🇬 新加坡 01"
     type: "hysteria2"
-    server: "13.212.78.215"
+    server: "66.90.116.144"
     port: 443
     udp: true
-    password: "qQe1z5kU8kN6SlKnDt9Ru3Qp"
+    password: "ff7af332-575f-4078-b4cc-0c6945a90fa6"
     skip-cert-verify: true
-    sni: "vpn-sg-001.fastervpn.world"
-  - name: "🇭🇰 香港 01"
+    sni: "app.streamru30.net"
+  - name: "🇳🇱 荷兰 01"
     type: "hysteria2"
-    server: "vpn-hk-004.fastervpn.world"
+    server: "promo.betust.net"
     port: 443
     udp: true
-    password: "H7mP2xY9kJ4nQ8wR5tF6vB3z"
+    password: "d4ca9415f0eac7897472e1e5b86d2e96"
     skip-cert-verify: true
-    sni: "vpn-hk-004.fastervpn.world"
-  - name: "🇭🇰 香港 02"
+    sni: "promo.betust.net"
+  - name: "🇩🇪 德国 01"
+    type: "hysteria2"
+    server: "dc1.evilnet.lat"
+    port: 443
+    udp: true
+    password: "cf4bb54a-7b88-4edf-962b-8068c7ecfffa"
+    skip-cert-verify: true
+  - name: "🇩🇪 德国 02"
+    type: "hysteria2"
+    server: "31.58.118.183"
+    port: 443
+    udp: true
+    password: "cf4bb54a-7b88-4edf-962b-8068c7ecfffa"
+    skip-cert-verify: true
+    sni: "dc1.evilnet.lat"
+  - name: "🇺🇸 美国 01"
     type: "vless"
-    server: "8.217.1.203"
+    server: "152.233.5.178"
     port: 8443
     udp: true
-    uuid: "8b17beac-b143-447d-aa68-14cbb121a602"
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "www.apple.com"
-    client-fingerprint: "chrome"
+    servername: "adfstat.yandex.ru"
+    client-fingerprint: "random"
     reality-opts:
-      public-key: "74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38"
-      short-id: "0bf55f64"
-  - name: "🇯🇵 日本 02"
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇳🇱 荷兰 02"
     type: "hysteria2"
-    server: "8.211.175.236"
-    port: 8443
-    udp: true
-    password: "u63SxILNwtrQZ7Y1ZrFaZfsA"
-    skip-cert-verify: true
-    sni: "8.211.175.236"
-  - name: "🇭🇰 香港 03"
-    type: "hysteria2"
-    server: "43.103.2.53"
+    server: "promo.betust.net"
     port: 443
     udp: true
-    password: "hAUdd15a7YGHUSgiPOUz"
+    password: "d4ca9415f0eac7897472e1e5b86d2e96"
     skip-cert-verify: true
+  - name: "🇩🇪 德国 03"
+    type: "hysteria2"
+    server: "hhhhh.apruxdomain.lol"
+    port: 443
+    udp: true
+    password: "t2lvBYjIC4MotWkAiOwURbQKd25rtE3O"
+    skip-cert-verify: true
+    sni: "hhhhh.apruxdomain.lol"
     obfs: "salamander"
-    obfs-password: "9veAh9pTbrAfDwM1fIYI"
-  - name: "🇸🇬 新加坡 02"
+    obfs-password: "qtcRpbf5MPDoZwa2cjpDv5c3"
+  - name: "🇳🇱 荷兰 03"
+    type: "vless"
+    server: "188.166.109.59"
+    port: 8443
+    udp: true
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "adfstat.yandex.ru"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇺🇸 美国 02"
     type: "trojan"
-    server: "15.235.184.127"
+    server: "proxy.csctvawtfagent.com"
     port: 443
     udp: true
-    password: "0ab6c98dae3b48e8b9c4a776b6c9c19a"
-    network: "tcp"
-    sni: "exploredigitaljobplatformandfindonlinework.com"
-  - name: "🇫🇷 法国 01"
-    type: "vless"
-    server: "163.245.42.87"
+    password: "SvCfTrojanbcdd0a945ddc"
+    network: "ws"
+    sni: "proxy.csctvawtfagent.com"
+    skip-cert-verify: true
+    ws-opts:
+      path: "/trojan-cf"
+      headers:
+        Host: "proxy.csctvawtfagent.com"
+  - name: "🇩🇪 德国 04"
+    type: "hysteria2"
+    server: "217.60.94.247"
     port: 443
     udp: true
-    uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f"
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "mother-earth.fyi"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-  - name: "🇬🇧 英国 01"
+    password: "cf4bb54a-7b88-4edf-962b-8068c7ecfffa"
+    skip-cert-verify: true
+    sni: "dc1.evilnet.lat"
+  - name: "🇮🇱 以色列 01"
     type: "vless"
-    server: "edge.bookmai.com"
-    port: 443
-    udp: true
-    uuid: "b9bfa54d-bc44-4592-a6d6-89a9665d286f"
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "mother-earth.fyi"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-  - name: "🌐 其他 01"
-    type: "vless"
-    server: "196.196.149.81"
-    port: 443
-    udp: true
-    uuid: "4201786b-d99b-4147-a5f0-20d47acddb81"
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "7aa271t.es1.h1clayd.click"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE"
-      short-id: "42426c882c5fcd41"
-  - name: "🌐 其他 01"
-    type: "vless"
-    server: "196.196.148.90"
-    port: 443
-    udp: true
-    uuid: "4201786b-d99b-4147-a5f0-20d47acddb81"
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "7aa271t.es9.h1clayd.click"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE"
-      short-id: "42426c882c5fcd41"
-  - name: "🌐 其他 02"
-    type: "vless"
-    server: "196.196.148.63"
+    server: "5d0319t.nl7.h1clayd.click"
     port: 443
     udp: true
     uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    network: "grpc"
+    network: "tcp"
     tls: true
-    servername: "717252g.nl8.h1clayd.click"
+    servername: "5d0319t.nl7.h1clayd.click"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs"
+      short-id: "361d0dd59c70516f"
+  - name: "🇷🇺 俄罗斯 01"
+    type: "hysteria2"
+    server: "188.225.39.176"
+    port: 443
+    udp: true
+    password: "0xJ5rAQVkpnQxcwec26DWh"
+    skip-cert-verify: true
+    sni: "www.godotengine.org"
+  - name: "🇮🇱 以色列 02"
+    type: "vless"
+    server: "8d3887t.nl25.h1clayd.shop"
+    port: 443
+    udp: true
+    uuid: "2d6b68d0-8376-4338-8225-db1c8226a6eb"
+    network: "tcp"
+    tls: true
+    servername: "8d3887t.nl25.h1clayd.shop"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM"
+      short-id: "3c32e1d148f1b29c"
+  - name: "🌐 其他 01"
+    type: "vless"
+    server: "79.182.72.116"
+    port: 443
+    udp: true
+    uuid: "66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2"
+    network: "tcp"
+    tls: true
+    servername: "4cbbbbt.nl28.hopnode.icu"
     client-fingerprint: "firefox"
     reality-opts:
-      public-key: "PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU"
-      short-id: "d3bd772514c87d28"
-    grpc-opts:
-      grpc-service-name: "204adda7e3da"
-  - name: "🇯🇵 日本 03"
-    type: "ss"
-    server: "149.22.87.241"
+      public-key: "udbCmKnlykY2WcKxqubtj6zQ-KqYFxWzrEGsyouqynQ"
+      short-id: "fa70d1e471ada5da"
+  - name: "🌐 其他 02"
+    type: "vless"
+    server: "8cc3e3t.us12.safetunn.shop"
     port: 443
     udp: true
-    cipher: "aes-128-gcm"
-    password: "shadowsocks"
-  - name: "🇯🇵 日本 04"
-    type: "ss"
-    server: "149.22.87.204"
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "8cc3e3t.us12.safetunn.shop"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI"
+      short-id: "0fce982486ad9e62"
+  - name: "🌐 其他 01"
+    type: "vless"
+    server: "196.196.148.234"
     port: 443
     udp: true
-    cipher: "aes-128-gcm"
-    password: "shadowsocks"
+    uuid: "45e66283-51ea-4184-8104-bef27b73b989"
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "8cc3e3t.us12.safetunn.shop"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI"
+      short-id: "0fce982486ad9e62"
+  - name: "🇮🇱 以色列 03"
+    type: "vless"
+    server: "109.66.98.59"
+    port: 443
+    udp: true
+    uuid: "6f5d3854-6509-4f10-8518-5df553058f2c"
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "e9cc2et.se-p1.hopnode.icu"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc"
+      short-id: "174f04d72624a174"
+  - name: "🇷🇺 俄罗斯 02"
+    type: "vless"
+    server: "45.15.179.54"
+    port: 443
+    udp: true
+    uuid: "891f0db1-7a8c-40b5-9c47-39f540e12c64"
+    network: "tcp"
+    tls: true
+    servername: "bdc5a0t.lt4.h1clayd.click"
+    client-fingerprint: "firefox"
+    reality-opts:
+      public-key: "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo"
+      short-id: "0b7a02ad3ef5b4e3"
 proxy-groups:
   - name: "选择"
     type: "select"
     proxies:
       - "自动"
-      - "🇯🇵 日本 01"
-      - "🇰🇷 韩国 01"
       - "🇸🇬 新加坡 01"
-      - "🇭🇰 香港 01"
-      - "🇭🇰 香港 02"
-      - "🇯🇵 日本 02"
-      - "🇭🇰 香港 03"
-      - "🇸🇬 新加坡 02"
-      - "🇫🇷 法国 01"
-      - "🇬🇧 英国 01"
-      - "🌐 其他 01"
+      - "🇳🇱 荷兰 01"
+      - "🇩🇪 德国 01"
+      - "🇩🇪 德国 02"
+      - "🇺🇸 美国 01"
+      - "🇳🇱 荷兰 02"
+      - "🇩🇪 德国 03"
+      - "🇳🇱 荷兰 03"
+      - "🇺🇸 美国 02"
+      - "🇩🇪 德国 04"
+      - "🇮🇱 以色列 01"
+      - "🇷🇺 俄罗斯 01"
+      - "🇮🇱 以色列 02"
       - "🌐 其他 01"
       - "🌐 其他 02"
-      - "🇯🇵 日本 03"
-      - "🇯🇵 日本 04"
+      - "🌐 其他 01"
+      - "🇮🇱 以色列 03"
+      - "🇷🇺 俄罗斯 02"
   - name: "自动"
     type: "url-test"
     url: "https://www.gstatic.com/generate_204"
     interval: 300
     tolerance: 80
     proxies:
-      - "🇯🇵 日本 01"
-      - "🇰🇷 韩国 01"
       - "🇸🇬 新加坡 01"
-      - "🇭🇰 香港 01"
-      - "🇭🇰 香港 02"
-      - "🇯🇵 日本 02"
-      - "🇭🇰 香港 03"
-      - "🇸🇬 新加坡 02"
-      - "🇫🇷 法国 01"
-      - "🇬🇧 英国 01"
-      - "🌐 其他 01"
+      - "🇳🇱 荷兰 01"
+      - "🇩🇪 德国 01"
+      - "🇩🇪 德国 02"
+      - "🇺🇸 美国 01"
+      - "🇳🇱 荷兰 02"
+      - "🇩🇪 德国 03"
+      - "🇳🇱 荷兰 03"
+      - "🇺🇸 美国 02"
+      - "🇩🇪 德国 04"
+      - "🇮🇱 以色列 01"
+      - "🇷🇺 俄罗斯 01"
+      - "🇮🇱 以色列 02"
       - "🌐 其他 01"
       - "🌐 其他 02"
-      - "🇯🇵 日本 03"
-      - "🇯🇵 日本 04"
+      - "🌐 其他 01"
+      - "🇮🇱 以色列 03"
+      - "🇷🇺 俄罗斯 02"
 rules:
   - "MATCH,选择"
