@@ -35,14 +35,13 @@ proxies:
     udp: true
     password: "d4ca9415f0eac7897472e1e5b86d2e96"
     skip-cert-verify: true
-  - name: "🇳🇱 荷兰 02"
+  - name: "🇺🇸 美国 01"
     type: "hysteria2"
-    server: "promo.betust.net"
-    port: 443
+    server: "179.254.94.184"
+    port: 8443
     udp: true
-    password: "d4ca9415f0eac7897472e1e5b86d2e96"
+    password: "0b396097d052915ef304b40d2bda6a2d"
     skip-cert-verify: true
-    sni: "promo.betust.net"
   - name: "🇩🇪 德国 01"
     type: "hysteria2"
     server: "31.58.118.183"
@@ -60,38 +59,31 @@ proxies:
     skip-cert-verify: true
   - name: "🇩🇪 德国 03"
     type: "vless"
-    server: "179.254.166.6"
-    port: 443
+    server: "57.129.76.128"
+    port: 8443
     udp: true
-    uuid: "adbd32cd-5086-413b-bb93-66b01ac33f7c"
-    network: "grpc"
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    network: "tcp"
     tls: true
-    servername: "voucherportal.cleanfoodshop.org"
-    client-fingerprint: "firefox"
-    grpc-opts:
-      grpc-service-name: "/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"
-  - name: "🇩🇪 德国 04"
-    type: "hysteria2"
-    server: "hhhhh.apruxdomain.lol"
-    port: 443
-    udp: true
-    password: "t2lvBYjIC4MotWkAiOwURbQKd25rtE3O"
-    skip-cert-verify: true
-    sni: "hhhhh.apruxdomain.lol"
-    obfs: "salamander"
-    obfs-password: "qtcRpbf5MPDoZwa2cjpDv5c3"
-  - name: "🇩🇪 德国 05"
+    flow: "xtls-rprx-vision"
+    servername: "adfstat.yandex.ru"
+    client-fingerprint: "random"
+    reality-opts:
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇮🇱 以色列 01"
     type: "vless"
-    server: "179.254.166.8"
+    server: "5d0319t.nl7.h1clayd.click"
     port: 443
     udp: true
-    uuid: "ae63fc82-33cf-4e57-abf1-431067ee54ff"
-    network: "grpc"
+    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
+    network: "tcp"
     tls: true
-    servername: "rankbackoff.cleanfoodshop.org"
-    client-fingerprint: "firefox"
-    grpc-opts:
-      grpc-service-name: "/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"
+    servername: "5d0319t.nl7.h1clayd.click"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs"
+      short-id: "361d0dd59c70516f"
   - name: "🇸🇪 瑞典 01"
     type: "hysteria2"
     server: "48.102.166.185"
@@ -101,32 +93,6 @@ proxies:
     skip-cert-verify: true
     obfs: "salamander"
     obfs-password: "da46afcd70aee39439c6bfdafa387235"
-  - name: "🇫🇮 芬兰 01"
-    type: "vless"
-    server: "164.5.225.125"
-    port: 443
-    udp: true
-    uuid: "1921f41b-3860-4a73-93c1-2d89e7b44b0b"
-    network: "tcp"
-    tls: true
-    servername: "55661dt.nl9.hopnode.icu"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY"
-      short-id: "e1fe01eaac657173"
-  - name: "🇮🇱 以色列 01"
-    type: "vless"
-    server: "76574ct.nl8.h1clayd.click"
-    port: 443
-    udp: true
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    network: "tcp"
-    tls: true
-    servername: "76574ct.nl8.h1clayd.click"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc"
-      short-id: "2ca59bdc5121f921"
   - name: "🇨🇭 瑞士 01"
     type: "vless"
     server: "194.147.173.117"
@@ -148,15 +114,12 @@ proxy-groups:
       - "🇸🇬 新加坡 01"
       - "🇸🇬 新加坡 02"
       - "🇳🇱 荷兰 01"
-      - "🇳🇱 荷兰 02"
+      - "🇺🇸 美国 01"
       - "🇩🇪 德国 01"
       - "🇩🇪 德国 02"
       - "🇩🇪 德国 03"
-      - "🇩🇪 德国 04"
-      - "🇩🇪 德国 05"
-      - "🇸🇪 瑞典 01"
-      - "🇫🇮 芬兰 01"
       - "🇮🇱 以色列 01"
+      - "🇸🇪 瑞典 01"
       - "🇨🇭 瑞士 01"
   - name: "自动"
     type: "url-test"
@@ -167,15 +130,12 @@ proxy-groups:
       - "🇸🇬 新加坡 01"
       - "🇸🇬 新加坡 02"
       - "🇳🇱 荷兰 01"
-      - "🇳🇱 荷兰 02"
+      - "🇺🇸 美国 01"
       - "🇩🇪 德国 01"
       - "🇩🇪 德国 02"
       - "🇩🇪 德国 03"
-      - "🇩🇪 德国 04"
-      - "🇩🇪 德国 05"
-      - "🇸🇪 瑞典 01"
-      - "🇫🇮 芬兰 01"
       - "🇮🇱 以色列 01"
+      - "🇸🇪 瑞典 01"
       - "🇨🇭 瑞士 01"
 rules:
   - "MATCH,选择"
