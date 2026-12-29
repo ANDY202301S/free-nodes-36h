@@ -8,90 +8,89 @@ mode: rule
 log-level: info
 ipv6: false
 proxies:
-  - name: "🇭🇰 香港 01"
-    type: "vless"
-    server: "181.215.18.22"
-    port: 443
-    udp: true
-    uuid: "b0f584cf-d5a1-41db-92a5-aa5b22b24bed"
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.ubuntu.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "nN-dapb9wZH7U5qxQ4PyJUnftMJO1KQK6pUqA_1feHE"
-      short-id: "fac2b6838ebd77f9"
   - name: "🇸🇬 新加坡 01"
     type: "vless"
-    server: "38.127.216.82"
+    server: "of.interviewpig.xyz"
     port: 443
     udp: true
-    uuid: "89900e62-0bb3-410e-991f-73001837294c"
+    uuid: "35d4f917-83ff-479e-97f1-a8c83778c33d"
     network: "tcp"
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "www.ubuntu.com"
+    servername: "of.interviewpig.xyz"
     client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "1lHyOfeMQnJ6e6tq75lwxCeLH6TGvjWoMP4R8zlCcBI"
-      short-id: "13f0524036c12fc7"
-  - name: "🇰🇷 韩国 01"
-    type: "vless"
-    server: "89.19.49.175"
-    port: 443
-    udp: true
-    uuid: "7e2f2c84-98dc-46a5-a641-83bd90625bd2"
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.ubuntu.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "LXK0Tpr1hvjmn46-5LmXg3S_vcpmAZPmoi19jQK_7DE"
-      short-id: "f0b83ca39040cf62"
+    alpn:
+      - "h2"
+      - "http/1.1"
   - name: "🇹🇼 台湾 01"
-    type: "vless"
-    server: "130.94.36.68"
+    type: "trojan"
+    server: "zhilegelian444.bpca2026.top"
     port: 443
     udp: true
-    uuid: "1e95ba10-cae4-4ecc-b8c9-f170fb71e401"
+    password: "9efd3f19-c7cb-4fa9-8d66-0598043597dc"
+    network: "ws"
+    sni: "zhilegelian444.bpca2026.top"
+    skip-cert-verify: true
+    ws-opts:
+      path: "/images"
+      headers:
+        Host: "zhilegelian444.bpca2026.top"
+  - name: "🇸🇬 新加坡 02"
+    type: "vless"
+    server: "107.149.188.208"
+    port: 443
+    udp: true
+    uuid: "ecf94f91-d273-44d6-aa61-b57b67668141"
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "www.17173.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g"
+      short-id: "d775f62d2182fd20"
+  - name: "🇯🇵 日本 01"
+    type: "vless"
+    server: "107.148.1.50"
+    port: 443
+    udp: true
+    uuid: "dd9e8ec4-fa5e-426e-99e9-ee3f873cb2cc"
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "www.17173.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y"
+      short-id: "8cba9f8699227340"
+  - name: "🇭🇰 香港 01"
+    type: "vless"
+    server: "191.223.39.187"
+    port: 443
+    udp: true
+    uuid: "afad8e36-5e33-4bc3-85c9-ae5d56d38fb7"
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "www.17173.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM"
+      short-id: "c6b71ca78e0b8edf"
+  - name: "🇮🇩 印尼 01"
+    type: "vless"
+    server: "103.77.106.197"
+    port: 443
+    udp: true
+    uuid: "ca89d559-5459-4bce-8ace-dd46bc72c7e7"
     network: "tcp"
     tls: true
     flow: "xtls-rprx-vision"
     servername: "www.ubuntu.com"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "G45q_rRSLtVkkIbM8Uvgrzd1P0-vctdMIXH_--H93hs"
-      short-id: "5d8f27f6f68c50ed"
-  - name: "🇻🇳 越南 01"
-    type: "vless"
-    server: "146.196.67.231"
-    port: 443
-    udp: true
-    uuid: "1f0815cc-b9e7-4511-ad27-c01c73fcbf91"
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.ubuntu.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "xzoeT1M64Upr5hikGDMBSLOUDUYVt-GZjkMGb9_yNj0"
-      short-id: "602f784758e1b5c1"
-  - name: "🇩🇪 德国 01"
-    type: "vless"
-    server: "46.28.69.209"
-    port: 443
-    udp: true
-    uuid: "f129b529-b45c-4c42-887f-9c311e157b5d"
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.ubuntu.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "u2PdzKen_5-t9FgXTEMyNTWEEjbVYDeBsWCTJxrZjhs"
-      short-id: "4258ff6011769b10"
+      public-key: "mm8q031wZVhxgpgIGS7L59xgaTo6iaqWvUv6MbAx3RE"
+      short-id: "d89f9c220834f97d"
   - name: "🇳🇱 荷兰 01"
     type: "hysteria2"
     server: "50.7.38.243"
@@ -100,171 +99,30 @@ proxies:
     password: "d4ca9415f0eac7897472e1e5b86d2e96"
     skip-cert-verify: true
     sni: "promo.betust.net"
-  - name: "🇫🇷 法国 01"
-    type: "vless"
-    server: "217.217.250.170"
-    port: 443
-    udp: true
-    uuid: "0fcaa241-ef61-41a2-89b8-55e8e668ead8"
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.ubuntu.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro"
-      short-id: "79ce32eef8138ae8"
-  - name: "🇳🇱 荷兰 02"
-    type: "vless"
-    server: "195.123.217.226"
-    port: 443
-    udp: true
-    uuid: "6688df19-344d-43a4-a88e-74818287e3d2"
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.ubuntu.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "JOFRhs2gRd2i2jViV4LIprSTCW4L1KjTBV1D77kvPEg"
-      short-id: "fbdbf5ffcf9db4f5"
-  - name: "🇩🇪 德国 02"
-    type: "vless"
-    server: "31.70.206.203"
-    port: 443
-    udp: true
-    uuid: "cb50423e-92a1-4afb-b767-8bd6bc435b67"
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "storage.yandexcloud.net"
-    client-fingerprint: "edge"
-    reality-opts:
-      public-key: "k9BuzZPnzofDcPTaa7ROHNIc9ww2jy3tLAJ04GuKvAQ"
-      short-id: "c44bcdb731f12c41"
-  - name: "🇺🇸 美国 01"
-    type: "vless"
-    server: "38.180.90.30"
-    port: 443
-    udp: true
-    uuid: "d2f54800-2f9d-47e8-b358-823db05b6fb4"
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "www.ubuntu.com"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "8Z0uSEL6CB7SD8HA6wcWo5g5aFugYwaeO2E8uDA4mGU"
-      short-id: "1f0edd3675488f96"
-  - name: "🇫🇮 芬兰 01"
-    type: "vless"
-    server: "164.138.2.35"
-    port: 8443
-    udp: true
-    uuid: "5d01aab9-4daf-4d0b-b4b7-467774895419"
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "apple.com"
-    client-fingerprint: "edge"
-    reality-opts:
-      public-key: "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc"
-      short-id: "6ba85179e30d4fc2"
-  - name: "🇮🇱 以色列 01"
-    type: "vless"
-    server: "109.66.98.170"
-    port: 443
-    udp: true
-    uuid: "d667b167-9fb1-46b9-a1fc-0893028bc8da"
-    network: "tcp"
-    tls: true
-    servername: "6bab49t.pl4.fernpath.top"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8"
-      short-id: "3fa7061ba75a8305"
-  - name: "🇰🇿 哈萨克斯坦 01"
-    type: "vless"
-    server: "2.27.130.64"
-    port: 443
-    udp: true
-    uuid: "2a33b816-991a-4a10-8dd4-d570758dc484"
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "kz.pink-service.ru"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "2fgsbEAn-ALVpjnE4ZTPrzaZY70vVplYwldCnslInE0"
-      short-id: "86b80f1e713a33ad"
-  - name: "🇮🇱 以色列 02"
-    type: "vless"
-    server: "c3c488t.de27.hopnode.icu"
-    port: 443
-    udp: true
-    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
-    network: "tcp"
-    tls: true
-    servername: "c3c488t.de27.hopnode.icu"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg"
-      short-id: "755b0495328ac861"
-  - name: "🇮🇱 以色列 03"
-    type: "vless"
-    server: "c3c488t.de27.hopnode.icu"
-    port: 443
-    udp: true
-    uuid: "e3a5bf36-5607-4fc7-bd56-a11d335e204b"
-    network: "tcp"
-    tls: true
-    servername: "c3c488t.de27.hopnode.icu"
-    client-fingerprint: "chrome"
-    reality-opts:
-      public-key: "Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg"
-      short-id: "755b0495328ac861"
 proxy-groups:
   - name: "选择"
     type: "select"
     proxies:
       - "自动"
-      - "🇭🇰 香港 01"
       - "🇸🇬 新加坡 01"
-      - "🇰🇷 韩国 01"
       - "🇹🇼 台湾 01"
-      - "🇻🇳 越南 01"
-      - "🇩🇪 德国 01"
+      - "🇸🇬 新加坡 02"
+      - "🇯🇵 日本 01"
+      - "🇭🇰 香港 01"
+      - "🇮🇩 印尼 01"
       - "🇳🇱 荷兰 01"
-      - "🇫🇷 法国 01"
-      - "🇳🇱 荷兰 02"
-      - "🇩🇪 德国 02"
-      - "🇺🇸 美国 01"
-      - "🇫🇮 芬兰 01"
-      - "🇮🇱 以色列 01"
-      - "🇰🇿 哈萨克斯坦 01"
-      - "🇮🇱 以色列 02"
-      - "🇮🇱 以色列 03"
   - name: "自动"
     type: "url-test"
     url: "https://www.gstatic.com/generate_204"
     interval: 300
     tolerance: 80
     proxies:
-      - "🇭🇰 香港 01"
       - "🇸🇬 新加坡 01"
-      - "🇰🇷 韩国 01"
       - "🇹🇼 台湾 01"
-      - "🇻🇳 越南 01"
-      - "🇩🇪 德国 01"
+      - "🇸🇬 新加坡 02"
+      - "🇯🇵 日本 01"
+      - "🇭🇰 香港 01"
+      - "🇮🇩 印尼 01"
       - "🇳🇱 荷兰 01"
-      - "🇫🇷 法国 01"
-      - "🇳🇱 荷兰 02"
-      - "🇩🇪 德国 02"
-      - "🇺🇸 美国 01"
-      - "🇫🇮 芬兰 01"
-      - "🇮🇱 以色列 01"
-      - "🇰🇿 哈萨克斯坦 01"
-      - "🇮🇱 以色列 02"
-      - "🇮🇱 以色列 03"
 rules:
   - "MATCH,选择"
