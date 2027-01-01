@@ -10,144 +10,164 @@ ipv6: false
 proxies:
   - name: "🇭🇰 香港 01"
     type: "vless"
-    server: "8.210.92.38"
-    port: 443
+    server: "39.109.101.59"
+    port: 8443
     udp: true
-    uuid: "4fc9dc3d-0d57-49e7-9bc0-e323165241bf"
+    uuid: "938463b7-7a71-4d2a-872b-9db71009f440"
     network: "tcp"
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "www.ebay.com"
+    servername: "www.microsoft.com"
     client-fingerprint: "chrome"
     reality-opts:
-      public-key: "vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA"
-      short-id: "d78318845237d9a9"
-  - name: "🇳🇱 荷兰 01"
+      public-key: "gHy2BRFzbZlrW8568goKqlCQ-YpsG64iJuGMP_wtVTg"
+      short-id: "b23efa60"
+  - name: "🇸🇬 新加坡 01"
     type: "vless"
-    server: "79.182.39.16"
+    server: "sg-sg-003.superfast-vpn.com"
     port: 443
     udp: true
-    uuid: "cda0862a-0f87-4be9-8ed8-1d0c9e382839"
-    network: "grpc"
-    tls: true
-    servername: "15b171g.nl7.h1clayd.click"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE"
-      short-id: "50a749f0eccb628c"
-    grpc-opts:
-      grpc-service-name: "5b79e8a94241"
-  - name: "🇺🇸 美国 01"
-    type: "trojan"
-    server: "proxy.csctvawtfagent.com"
-    port: 443
-    udp: true
-    password: "SvCfTrojanbcdd0a945ddc"
-    network: "ws"
-    sni: "proxy.csctvawtfagent.com"
-    skip-cert-verify: true
-    ws-opts:
-      path: "/trojan-cf"
-      headers:
-        Host: "proxy.csctvawtfagent.com"
-  - name: "🇸🇪 瑞典 01"
-    type: "vless"
-    server: "82.41.162.192"
-    port: 443
-    udp: true
-    uuid: "2fdf0aa3-2133-471b-a20e-c1abcf3fee74"
+    uuid: "8673eeae-6eb2-4161-bc64-eae476d74990"
     network: "tcp"
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "ad3b88t.se5.h1clayd.shop"
-    client-fingerprint: "firefox"
+    servername: "www.googletagmanager.com"
+    client-fingerprint: "chrome"
     reality-opts:
-      public-key: "9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM"
-      short-id: "72970fffa25bc747"
+      public-key: "_Vh-CYHiog3kK0YFRlSAn3pqbZxzT2UMaEfdpzafhHY"
+      short-id: "2a51b55c"
+  - name: "🇳🇱 荷兰 01"
+    type: "hysteria2"
+    server: "promo.betust.net"
+    port: 443
+    udp: true
+    password: "d4ca9415f0eac7897472e1e5b86d2e96"
+    skip-cert-verify: true
+    sni: "promo.betust.net"
+  - name: "🌐 其他 01"
+    type: "vless"
+    server: "130.94.120.81"
+    port: 443
+    udp: true
+    uuid: "02889acc-ec94-4529-bb57-1ea9c0c82d92"
+    network: "tcp"
+    tls: true
+    flow: "xtls-rprx-vision"
+    servername: "www.ubuntu.com"
+    client-fingerprint: "chrome"
+    reality-opts:
+      public-key: "H9m_8VF9PWF2NTCNCJT38h3zFB5rj0rC33NI56UVQ2w"
+      short-id: "bab903504066c4ca"
   - name: "🇵🇱 波兰 01"
     type: "vless"
-    server: "177.202.71.170"
+    server: "199.19.77.70"
     port: 443
     udp: true
-    uuid: "06285b43-b428-4512-9e49-715154406d4a"
+    uuid: "55bd4521-3f45-4749-9855-6f37d0140984"
     network: "tcp"
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "plcdn-a1.msemse.ru"
+    servername: "da1c91t.es2.hopnode.icu"
     client-fingerprint: "firefox"
     reality-opts:
-      public-key: "0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA"
-      short-id: "58b281371fb21d07"
-  - name: "🇵🇱 波兰 02"
-    type: "vless"
-    server: "plcdn-a1.msemse.ru"
-    port: 443
+      public-key: "DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ"
+      short-id: "495b02e4ce9bacd3"
+  - name: "🇭🇰 香港 02"
+    type: "trojan"
+    server: "152.175.12.244"
+    port: 55619
     udp: true
-    uuid: "06285b43-b428-4512-9e49-715154406d4a"
+    password: "0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b"
+    network: "tcp"
+    sni: "www.biliimg.com"
+    skip-cert-verify: true
+  - name: "🇺🇸 美国 01"
+    type: "hysteria2"
+    server: "23.82.99.162"
+    port: 2443
+    udp: true
+    password: "b652305a-0c63-4527-8cb3-0ea582076124"
+    skip-cert-verify: true
+    sni: "dal3.freeguard.org"
+  - name: "🇺🇸 美国 02"
+    type: "hysteria2"
+    server: "51.81.87.73"
+    port: 2443
+    udp: true
+    password: "b652305a-0c63-4527-8cb3-0ea582076124"
+    skip-cert-verify: true
+    sni: "rs6.freeguard.org"
+  - name: "🇺🇸 美国 03"
+    type: "hysteria2"
+    server: "209.50.228.248"
+    port: 2443
+    udp: true
+    password: "b652305a-0c63-4527-8cb3-0ea582076124"
+    skip-cert-verify: true
+    sni: "ma2.freeguard.org"
+  - name: "🇳🇱 荷兰 02"
+    type: "vless"
+    server: "95.155.131.115"
+    port: 52014
+    udp: true
+    uuid: "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     network: "tcp"
     tls: true
     flow: "xtls-rprx-vision"
-    servername: "plcdn-a1.msemse.ru"
-    client-fingerprint: "firefox"
+    servername: "cloudflare.com"
+    client-fingerprint: "random"
     reality-opts:
-      public-key: "0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA"
-      short-id: "58b281371fb21d07"
-  - name: "🇫🇮 芬兰 01"
-    type: "vless"
-    server: "144.31.150.19"
-    port: 443
+      public-key: "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s"
+      short-id: "d4b7e8c1a9f2b3e5"
+  - name: "🇩🇪 德国 01"
+    type: "hysteria2"
+    server: "31.76.27.151"
+    port: 48295
     udp: true
-    uuid: "06285b43-b428-4512-9e49-715154406d4a"
+    password: "5wnfo81jw35128k0"
+    skip-cert-verify: true
+    sni: "31.76.27.151"
+    obfs: "salamander"
+    obfs-password: "141bykif4148rtll"
+  - name: "🇩🇪 德国 02"
+    type: "vless"
+    server: "static5.cnavippanel.com"
+    port: 6655
+    udp: true
+    uuid: "6ca382d7-4d2d-4982-8d1b-4152e5858761"
     network: "tcp"
     tls: true
-    flow: "xtls-rprx-vision"
-    servername: "fi-outgress.cdn.msemse.ru"
-    client-fingerprint: "chrome"
+    servername: "tgju.org"
+    client-fingerprint: "edge"
     reality-opts:
-      public-key: "9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww"
-      short-id: "56cf3d9448b626bf"
-  - name: "🇷🇺 俄罗斯 01"
-    type: "vless"
-    server: "starling.antiviruses.cc"
-    port: 443
+      public-key: "Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE"
+      short-id: "6ab3373ea7da156f"
+  - name: "🌐 其他 01"
+    type: "hysteria2"
+    server: "103.97.91.17"
+    port: 2443
     udp: true
-    uuid: "9079c417-1540-4e4f-b405-e63aa4df7842"
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "starling.antiviruses.cc"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "JAnDjHKuc2biWdqqXD9nPtARVsR2oJ8DgqpTljhcfUM"
-      short-id: "5483a67ef2a63f1a"
-  - name: "🇧🇬 保加利亚 01"
-    type: "vless"
-    server: "bl2-mwscloud.msemse.ru"
-    port: 443
-    udp: true
-    uuid: "06285b43-b428-4512-9e49-715154406d4a"
-    network: "tcp"
-    tls: true
-    flow: "xtls-rprx-vision"
-    servername: "bl2-mwscloud.msemse.ru"
-    client-fingerprint: "firefox"
-    reality-opts:
-      public-key: "0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4"
-      short-id: "165392389d994467"
+    password: "b652305a-0c63-4527-8cb3-0ea582076124"
+    skip-cert-verify: true
+    sni: "la.freeguard.org"
 proxy-groups:
   - name: "选择"
     type: "select"
     proxies:
       - "自动"
       - "🇭🇰 香港 01"
+      - "🇸🇬 新加坡 01"
       - "🇳🇱 荷兰 01"
-      - "🇺🇸 美国 01"
-      - "🇸🇪 瑞典 01"
+      - "🌐 其他 01"
       - "🇵🇱 波兰 01"
-      - "🇵🇱 波兰 02"
-      - "🇫🇮 芬兰 01"
-      - "🇷🇺 俄罗斯 01"
-      - "🇧🇬 保加利亚 01"
+      - "🇭🇰 香港 02"
+      - "🇺🇸 美国 01"
+      - "🇺🇸 美国 02"
+      - "🇺🇸 美国 03"
+      - "🇳🇱 荷兰 02"
+      - "🇩🇪 德国 01"
+      - "🇩🇪 德国 02"
+      - "🌐 其他 01"
   - name: "自动"
     type: "url-test"
     url: "https://www.gstatic.com/generate_204"
@@ -155,13 +175,17 @@ proxy-groups:
     tolerance: 80
     proxies:
       - "🇭🇰 香港 01"
+      - "🇸🇬 新加坡 01"
       - "🇳🇱 荷兰 01"
-      - "🇺🇸 美国 01"
-      - "🇸🇪 瑞典 01"
+      - "🌐 其他 01"
       - "🇵🇱 波兰 01"
-      - "🇵🇱 波兰 02"
-      - "🇫🇮 芬兰 01"
-      - "🇷🇺 俄罗斯 01"
-      - "🇧🇬 保加利亚 01"
+      - "🇭🇰 香港 02"
+      - "🇺🇸 美国 01"
+      - "🇺🇸 美国 02"
+      - "🇺🇸 美国 03"
+      - "🇳🇱 荷兰 02"
+      - "🇩🇪 德国 01"
+      - "🇩🇪 德国 02"
+      - "🌐 其他 01"
 rules:
   - "MATCH,选择"
